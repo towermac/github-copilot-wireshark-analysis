@@ -1,0 +1,38 @@
+# Wireshark files
+*.pcap
+*.pcapng
+*.cap
+
+# PowerShell
+*.ps1xml
+
+# Logs
+*.log
+*.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Output files
+analysis-output/
+reports/
+extracted-sessions/
+*.md.backup
+
+# Windows
+$RECYCLE.BIN/
+*.lnk
